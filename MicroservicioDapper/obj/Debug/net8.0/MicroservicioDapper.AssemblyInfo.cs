@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MicroservicioDapper")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+62424c15396a82639cdab63f18720d716e00b7a2")]
 [assembly: System.Reflection.AssemblyProductAttribute("MicroservicioDapper")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MicroservicioDapper")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

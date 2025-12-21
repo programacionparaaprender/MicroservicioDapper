@@ -37,3 +37,15 @@ curl -X POST https://localhost:7245/api/products \
 
   curl https://localhost:7245/api/products
 
+
+  ### librerias para pruebas unitarias
+>- dotnet add package xunit
+>- dotnet add package xunit.runner.visualstudio
+>- dotnet add package Moq
+>- dotnet add package Microsoft.NET.Test.Sdk
+>- dotnet add package Microsoft.AspNetCore.Mvc.Core
+>- dotnet remove package NUnit
+>- dotnet remove package NUnit3TestAdapter
+
+
+

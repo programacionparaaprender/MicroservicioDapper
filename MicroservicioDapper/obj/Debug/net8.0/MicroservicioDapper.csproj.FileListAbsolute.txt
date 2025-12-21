@@ -84,3 +84,4 @@ C:\Users\luis1\Documents\htdocs\plantilla\MicroservicioDapper\MicroservicioDappe
 C:\Users\luis1\Documents\htdocs\plantilla\MicroservicioDapper\MicroservicioDapper\obj\Debug\net8.0\MicroservicioDapper.pdb
 C:\Users\luis1\Documents\htdocs\plantilla\MicroservicioDapper\MicroservicioDapper\obj\Debug\net8.0\MicroservicioDapper.genruntimeconfig.cache
 C:\Users\luis1\Documents\htdocs\plantilla\MicroservicioDapper\MicroservicioDapper\obj\Debug\net8.0\ref\MicroservicioDapper.dll
+C:\Users\luis1\Documents\htdocs\plantilla\MicroservicioDapper\MicroservicioDapper\obj\Debug\net8.0\MicroservicioDapper.sourcelink.json
